@@ -1,0 +1,44 @@
+@charset "utf-8";
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(to right, #5dc2c2, #3b9e9eb2);
+}
+
+main {
+    background-color: white;
+    width: 900px;
+    border-radius: 1em;
+    padding: 12px;
+    margin: auto;
+    box-shadow: 2px 2px 12px rgba(8, 8, 8, 0.103);
+}
+
+h1{
+    color: #014040;
+    text-align: center;
+    text-shadow: 1px 2px 1px #f01a078e;
+}
+
+h2 {
+    color: rgba(17, 74, 218, 0.829);
+}
+
+p {
+    text-align: justify;
+}
+
+footer {
+    background-color: #cccccc00;
+    color: rgb(114, 6, 6);
+    padding: 8px;
+}
+
+footer > p {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.1em;
+    color: #ec0909;
+}
