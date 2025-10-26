@@ -1,33 +1,60 @@
 @charset "utf-8";
 * {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
 }
 
 body {
     background-image: linear-gradient(to right, #5dc2c2, #3b9e9eb2);
 }
 
+header {
+    background-image: linear-gradient(#419999, #187575);
+    color: #6e7fda;
+    min-height: 100px;
+    padding-top: 80px;
+    font-weight: bold;
+}
+
+header > h1, p {
+    color: rgb(7, 23, 240);
+    font-size: 1.2em;
+    margin: auto;
+    text-align: center;
+}
+
+header, h2 {
+    font-size: 1.3em;
+    color: #f7faf7;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #0d4b86;
+}
+
+main > p {
+    font-size: 1.2em;
+    color: rgb(178, 6, 184);
+    font-style: italic;
+    max-width: 1200px;
+    text-align: justify;
+}
+
 main {
     background-color: white;
-    width: 900px;
-    border-radius: 1em;
-    padding: 12px;
+    max-width: 902px;
+    border-bottom-left-radius: 0.3em;
+    border-bottom-right-radius: 0.3em;
     margin: auto;
+    padding: 30px;
+    border-radius: 1em;
     box-shadow: 2px 2px 12px rgba(8, 8, 8, 0.103);
-}
 
-h1{
-    color: #014040;
-    text-align: center;
-    text-shadow: 1px 2px 1px #f01a078e;
-}
-
-h2 {
-    color: rgba(17, 74, 218, 0.829);
 }
 
 p {
     text-align: justify;
+    font-display: block;
 }
 
 footer {
